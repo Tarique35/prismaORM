@@ -1,0 +1,32 @@
+{
+  "name": "prismaorm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tarique35/prismaORM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Tarique35/prismaORM/issues"
+  },
+  "homepage": "https://github.com/Tarique35/prismaORM#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "prisma": "^7.0.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-mariadb": "^7.0.1",
+    "@prisma/client": "^7.0.1",
+    "dotenv": "^17.2.3"
+  }
+}
